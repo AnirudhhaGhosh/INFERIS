@@ -7,3 +7,11 @@ dist/
 build/
 Setup/
 Information Security-PS2.pdf
+
+# Local environments, installer, test scratch & caches
+.venv/
+Setup/
+samples/
+__pycache__/
+*.py[cod]
+.pytest_cache/
